@@ -365,3 +365,5 @@ Covers the transform stage (flags, revenue, validation, column ordering), the pr
 <!-- Last updated: 2026-11-29 -->
 
 <!-- Last updated: 2026-12-02 -->
+
+<!-- Last updated: 2026-12-04 -->
